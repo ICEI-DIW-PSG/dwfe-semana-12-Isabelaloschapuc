@@ -5,11 +5,13 @@ Nesta atividade, vamos desenvolver um sistema simples de cadastro de funcionári
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Isabela Loscha Rajão Silva
+- Matricula: 915156
 
 ## Prints do trabalho
 
 <<  COLOQUE A IMAGEM - CARDS DE PELO MENOS 5 FUNCIONÁRIOS CADASTRADOS - AQUI >>
+![funcionarios](Captura%20de%20tela%202026-06-14%20203739.png)
 
 <<  COLOQUE A IMAGEM - LOCALSTORAGE NO NAVEGADOR - AQUI >>
+![localstorage](Captura%20de%20tela%202026-06-14%20205553.png)

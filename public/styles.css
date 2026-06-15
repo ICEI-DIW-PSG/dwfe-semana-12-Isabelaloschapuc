@@ -1,0 +1,38 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(225, 225, 225);
+}
+h1{
+    padding-top: 40px;
+    font-size: 6em;
+    color: rgb(62, 43, 80);
+}
+#formu{
+    background-color: rgb(242, 201, 242);
+    width: 400px;
+    height: 200px;
+    display: block;
+    margin-left: 40%;
+}
+label{
+    font-size: 25px;
+    margin: 20px;
+}
+input{
+    height: 20px;
+}
+input#cadas{
+    margin: 10px;
+    width: 200px;
+    height: 30px;
+}
+h2{
+    padding-top: 40px;
+    font-size: 6em;
+    color: rgb(62, 43, 80);
+}

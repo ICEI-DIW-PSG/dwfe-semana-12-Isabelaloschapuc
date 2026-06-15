@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +8,22 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <h1>Cadastro de funcionários</h1>
+    <div id="formu">
+        <form id="cadastro">
+            <p><label for="inome">Nome:</label><input type="text" name="nome" id="inome"></p>
+            <p><label for="iemail">Email:</label><input type="email" name="email" id="iemail"></p>
+            <p><label for="icargo">Cargo:</label><input type="text" name="cargo" id="icargo"></p>
+            <p><label for="idepartamento">Departamento:</label><input type="text" name="depar" id="idepartamento"></p>
+            <p><label for="isenha">Senha:</label><input type="password" name="senha" id="isenha"></p>
+            <input type="submit" value="Cadastrar" id="cadas">
+        </form>
+    </div>
+    <section>
+        <h2>Lista de funcionários</h2>
+        <div id="funciona"></div>
+    </section>
+    <div id="quantfuncio"></div>
     
 </body>
 </html>
